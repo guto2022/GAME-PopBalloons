@@ -1,6 +1,6 @@
 # 🏹🎈 GAME-ArcheryBalloons
 
-> **Status:** 🚧 Em construção
+> **Status:** ✔️ Concluído
 
 ## 📖 Sobre
 
